@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sokha & Devi Wedding</title>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&family=Moul&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --royal-blue: #123456;
+            --soft-blue: #f0f7ff;
+            --gold-text: #b8860b;
+            --white: #ffffff;
+        }
+
+        * { box-sizing: border-box; }
+        
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Kantumruy Pro', sans-serif;
+            background-color: var(--soft-blue);
+            color: var(--royal-blue);
+            scroll-behavior: smooth;
+        }
+
+        /* Hero Section - The "Cover" */
+        .page-section {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 40px 20px;
+            text-align: center;
+            position: relative;
+            background: white;
+            border-bottom: 2px solid #e1e8ed;
+        }
+
+        .watercolor-bg {
+            background-image: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)), 
+                              url('https://www.transparenttextures.com/patterns/cloud-fun.png');
+            background-color: var(--soft-blue);
+        }
+
+        .moul { font-family: 'Moul', cursive; font-size: 1.8rem; line-height: 2; color: var(--royal-blue); }
+        .english-script { font-family: 'Mrs Saint Delafield', cursive; font-size: 3.5rem; color: var(--gold-text); margin: -10px 0; }
+        
+        /* Floral Ornaments */
+        .floral-top { width: 150px; margin-bottom: 20px; opacity: 0.8; }
+        .floral-divider { width: 100px; margin: 20px 0; }
+
+        /* Countdown Style */
+        .timer-container {
+            display: flex;
+            gap: 15px;
+            margin: 30px 0;
+        }
+        .timer-box {
+            background: var(--royal-blue);
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            min-width: 65px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .timer-box span { display: block; font-size: 1.2rem; font-weight: bold; }
+        .timer-box label { font-size: 0.7rem; text-transform: uppercase; }
+
+        /* Info Card Style */
+        .info-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            max-width: 500px;
+            width: 100%;
+            border: 1px solid #d4af3733;
+        }
+
+        .btn-action {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 30px;
+            background: var(--royal-blue);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            border: 1px solid var(--royal-blue);
+        }
+        .btn-action:hover {
+            background: white;
+            color: var(--royal-blue);
+        }
+
+        /* Simple Fade In Animation */
+        .fade-in {
+            animation: fadeIn 2s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        footer { padding: 40px; text-align: center; background: white; font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+    <section class="page-section watercolor-bg fade-in">
+        <p class="moul" style="font-size: 1rem;">សេចក្តីជូនដំណឹង</p>
+        <div class="moul">អាពាហ៍ពិពាហ៍</div>
+        
+        <div style="font-size: 2rem; color: var(--gold-text);">❃</div>
+        
+        <div class="moul" style="margin-top: 20px;">សោម សុខា</div>
+        <div class="english-script">Sokha</div>
+        <div class="moul" style="font-size: 1rem; color: var(--gold-text);">&</div>
+        <div class="moul">កែវ ទេវី</div>
+        <div class="english-script">Devy</div>
+        
+        <p style="margin-top: 30px; letter-spacing: 2px;">15 . MAY . 2026</p>
+    </section>
+
+    <section class="page-section">
+        <div class="info-card">
+            <p class="moul" style="color: var(--gold-text); font-size: 1rem;">នាមមាតាបិតា</p>
+            <div style="display: flex; justify-content: space-between; text-align: left; margin-top: 20px;">
+                <div style="width: 48%;">
+                    <p><strong>មាតាបិតាខាងប្រុស</strong></p>
+                    <p>លោក សោម ជា<br>អ្នកស្រី មាស សុភី</p>
+                </div>
+                <div style="width: 48%; text-align: right;">
+                    <p><strong>មាតាបិតាខាងស្រី</strong></p>
+                    <p>លោក ហេង ទេព<br>អ្នកស្រី ចាន់ ធីតា</p>
+                </div>
+            </div>
+            <div class="floral-divider" style="margin: 20px auto; border-top: 1px solid var(--gold-text);"></div>
+            <p>សូមគោរពអញ្ជើញ ឯកឧត្តម លោកជំទាវ លោកអ្នកស្រី អ្នកនាងកញ្ញា ចូលរួមជាកិត្តិយស!</p>
+        </div>
+    </section>
+
+    <section class="page-section watercolor-bg">
+        <h2 class="moul">កម្មវិធីរៀបការ</h2>
+        <p>ថ្ងៃសៅរ៍ ទី១៥ ខែឧសភា ឆ្នាំ២០២៦</p>
+        
+        <div class="timer-container">
+            <div class="timer-box"><span id="days">00</span><label>Days</label></div>
+            <div class="timer-box"><span id="hours">00</span><label>Hrs</label></div>
+            <div class="timer-box"><span id="mins">00</span><label>Min</label></div>
+        </div>
+
+        <p><strong>មជ្ឈមណ្ឌលសន្និបាត និងពិព័រណ៍កោះពេជ្រ</strong></p>
+        <p>អគារ G | វេលាម៉ោង ៤:០០ រសៀល</p>
+        
+        <a href="https://maps.google.com" class="btn-action">FIND THE WAY</a>
+    </section>
+
+    <footer>
+        <p class="moul" style="font-size: 0.7rem;">សូមអរគុណ</p>
+        <p>SEE YOU AT THE WEDDING!</p>
+    </footer>
+
+    <script>
+        // Set your wedding date here
+        const weddingDate = new Date("May 15, 2026 16:00:00").getTime();
+
+        function updateTimer() {
+            const now = new Date().getTime();
+            const diff = weddingDate - now;
+
+            const d = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const h = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const m = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+
+            document.getElementById('days').innerText = d;
+            document.getElementById('hours').innerText = h;
+            document.getElementById('mins').innerText = m;
+        }
+
+        setInterval(updateTimer, 1000);
+        updateTimer();
+    </script>
+</body>
+</html>
